@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Role - Agrovet Zoo</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #D0E7D1, #f4fbf4);
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar{
+      background: rgba(0,0,0,0.55);
+      border:none;
+      margin-bottom:0;
+    }
+
+    .navbar .navbar-nav > li > a{
+      color:white !important;
+      font-weight:600;
+      letter-spacing:1px;
+      padding:25px 18px;
+      font-size:15px;
+    }
+
+    .navbar .navbar-nav > li > a:hover{
+      color:#a5d6a7 !important;
+    }
+
+    .navbar .navbar-nav > .active > a{
+      background:transparent !important;
+      color:#a5d6a7 !important;
+      border-bottom:2px solid #a5d6a7;
+    }
+
+    .navbar-toggle{
+      border:2px solid white;
+    }
+
+    .navbar-toggle .icon-bar{
+      background:white;
+    }
+
+    /* ===== MOBILE NAVBAR ===== */
+    @media (max-width:767px){
+
+      .navbar-header{
+        float:none;
+        text-align:center;
+      }
+
+      .navbar-toggle{
+        float:none;
+        display:inline-block;
+        margin:18px auto;
+        padding:12px 20px;
+      }
+
+      .navbar-toggle .icon-bar{
+        width:34px;
+        height:4px;
+      }
+
+      .navbar-collapse{
+        background:rgba(0,0,0,0.85);
+      }
+
+      .navbar .navbar-nav > li > a{
+        padding:14px;
+      }
+    }
+
+    /* HERO */
+    .hero{
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                  url('images/zoo.jpg') center/cover no-repeat;
+      color:white;
+      text-align:center;
+      padding:120px 20px 60px;
+    }
+
+    .hero h1{
+      font-size:48px;
+      letter-spacing:2px;
+      font-weight:600;
+      margin:0;
+    }
+
+    /* JOB SECTION */
+    .job {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .job h2 {
+      font-size: 44px;
+      color: #2c7a2c;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .job h2::after{
+      content:'';
+      width:80px;
+      height:4px;
+      background:#2c7a2c;
+      display:block;
+      margin:15px auto 0;
+      border-radius:10px;
+    }
+
+    .job-box{
+      background:white;
+      max-width:1000px;
+      margin:60px auto 0;
+      padding:40px 35px;
+      border-radius:25px;
+      box-shadow:0 15px 25px rgba(0,0,0,0.08);
+      border-top:6px solid #2c7a2c;
+
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      text-align:center;
+
+      transition:0.3s ease;
+    }
+
+    .job-box:hover{
+      transform:translateY(-3px);
+      box-shadow:0 20px 30px rgba(0,0,0,0.12);
+    }
+
+    .job-box img{
+      width:260px;
+      height:auto;
+      border-radius:15px;
+      margin-bottom:25px;
+    }
+
+    .job-box h3{
+      font-size:26px;
+      color:#2c7a2c;
+      margin-bottom:15px;
+    }
+
+    .job-box p{
+      font-size:18px;
+      line-height:1.9;
+      color:#555;
+      max-width:800px;
+    }
+
+    footer{
+      margin-top:80px;
+      background:#2c7a2c;
+      color:white;
+      text-align:center;
+      padding:18px;
+      font-size:15px;
+    }
+
+    /* MOBILE */
+    @media (max-width:600px){
+
+      .hero{
+        padding:90px 20px 50px;
+      }
+
+      .hero h1{
+        font-size:28px;
+        line-height:1.4;
+      }
+
+      .job h2{
+        font-size:32px;
+      }
+
+      .job-box{
+        padding:25px 20px;
+      }
+
+      .job-box img{
+        width:100%;
+        max-width:250px;
+      }
+
+      .job-box p{
+        font-size:16px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation">
+    <div class="container">
+
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mainNav">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="abt.html">ABOUT US</a></li>
+          <li><a href="exp.html">EXPERIENCE</a></li>
+          <li class="active"><a href="job.html">JOB ROLE</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Discover Nature. Learn with Animals. Experience Agro Life.</h1>
+  </div>
+
+  <!-- JOB SECTION -->
+  <main>
+    <section class="job">
+
+      <h2>Job Role</h2>
+
+      <div class="job-box">
+
+        <img src="images/amirulaiman.jpg" alt="Vaterinar">
+
+        <h3>Muhammad Amirul Aiman</h3>
+
+        <p>
+          <li>
+            Muhammad Amirul Aiman ialah kakitangan zoo dan penjagaan haiwan yang bertanggungjawab menjaga kesihatan, kebajikan dan keselamatan haiwan. Tugas utamanya termasuk memantau kesihatan haiwan setiap hari, membantu doktor haiwan semasa rawatan, menyediakan dan menguruskan jadual pemakanan haiwan, dan memastikan kandang bersih, selamat dan bersih.
+          </li>
+        </p>
+
+        <p>
+          <li>
+            Beliau juga mengikuti amalan biosekuriti yang ketat untuk mencegah penyakit dan menyokong bimbingan pelawat dengan mendidik orang ramai tentang interaksi haiwan yang selamat dan pengetahuan asas haiwan. Melalui peranan ini, beliau telah memperoleh pengalaman dalam pengendalian haiwan, kerja berpasukan, tanggungjawab, dan sokongan asas veterinar.
+          </li>
+          
+        </p>
+
+      </div>
+
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 <strong>Taman Agrovet Zoo</strong> | Padang Besar, Perlis
+  </footer>
+
+  <!-- jQuery + Bootstrap JS -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>

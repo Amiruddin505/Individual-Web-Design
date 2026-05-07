@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Agrovet Zoo</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #D0E7D1, #f4fbf4);
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar{
+      background: rgba(0,0,0,0.55);
+      border:none;
+      margin-bottom:0;
+    }
+
+    .navbar .navbar-nav > li > a{
+      color:white !important;
+      font-weight:600;
+      letter-spacing:1px;
+      padding:25px 18px;
+      font-size:15px;
+    }
+
+    .navbar .navbar-nav > li > a:hover{
+      color:#a5d6a7 !important;
+    }
+
+    .navbar .navbar-nav > .active > a{
+      background:transparent !important;
+      color:#a5d6a7 !important;
+      border-bottom:2px solid #a5d6a7;
+    }
+
+    .navbar-toggle{
+      border:2px solid white;
+    }
+
+    .navbar-toggle .icon-bar{
+      background:white;
+    }
+
+    /* ===== MOBILE NAVBAR ===== */
+    @media (max-width:767px){
+
+      .navbar-header{
+        float:none;
+        text-align:center;
+      }
+
+      .navbar-toggle{
+        float:none;
+        display:inline-block;
+        margin:18px auto;
+        padding:12px 20px;
+      }
+
+      .navbar-toggle .icon-bar{
+        width:34px;
+        height:4px;
+      }
+
+      .navbar-collapse{
+        background:rgba(0,0,0,0.85);
+      }
+
+      .navbar .navbar-nav > li > a{
+        padding:14px;
+      }
+    }
+
+    /* HERO */
+    .hero{
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                  url('images/zoo.jpg') center/cover no-repeat;
+      color:white;
+      text-align:center;
+      padding:120px 20px 60px;
+    }
+
+    .hero h1{
+      font-size:48px;
+      letter-spacing:2px;
+      font-weight:600;
+      margin:0;
+    }
+
+    /* ABOUT SECTION */
+    .about {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 44px;
+      color: #2c7a2c;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .about h2::after{
+      content:'';
+      width:80px;
+      height:4px;
+      background:#2c7a2c;
+      display:block;
+      margin:15px auto 0;
+      border-radius:10px;
+    }
+
+    .about .subtitle {
+      color: #4a4a4a;
+      max-width: 850px;
+      margin: 0 auto 60px;
+      line-height: 1.8;
+      font-size: 18px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .about-box {
+      background: #ffffff;
+      padding: 35px 30px;
+      border-radius: 25px;
+      box-shadow: 0 15px 25px rgba(0,0,0,0.08);
+      transition: all 0.4s ease;
+      border-top:6px solid #2c7a2c;
+      text-align: left;
+    }
+
+    .about-box:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 25px 35px rgba(0,0,0,0.12);
+    }
+
+    .about-box h3 {
+      font-size: 24px;
+      color: #2c7a2c;
+      margin-bottom: 15px;
+    }
+
+    .about-box p {
+      font-size: 18px;
+      line-height: 1.9;
+      color: #555;
+    }
+
+    footer{
+      margin-top:80px;
+      background:#2c7a2c;
+      color:white;
+      text-align:center;
+      padding:18px;
+      font-size:15px;
+    }
+
+    /* MOBILE */
+    @media (max-width: 600px) {
+
+      .hero{
+        padding:90px 20px 50px;
+      }
+
+      .hero h1{
+        font-size:28px;
+        line-height:1.4;
+      }
+
+      .about h2 {
+        font-size: 32px;
+      }
+
+      .about-box p{
+        font-size:16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation">
+    <div class="container">
+
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mainNav">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="abt.html">ABOUT US</a></li>
+          <li class="active"><a href="exp.html">EXPERIENCE</a></li>
+          <li><a href="job.html">JOB ROLE</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Discover Nature. Learn with Animals. Experience Agro Life.</h1>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <section class="about">
+
+    <h2>Pengalaman - Muhammad Amirul Aiman</h2>
+
+    <p class="subtitle">
+      Taman pendidikan dan rekreasi yang memberi tumpuan kepada pertanian,
+      penjagaan haiwan dan kesedaran terhadap alam sekitar. Kami menyediakan
+      pengalaman pembelajaran secara langsung yang bermakna untuk keluarga,
+      pelajar dan pengunjung daripada pelbagai peringkat umur.
+    </p>
+
+    <div class="about-grid">
+
+      <div class="about-box">
+        <h3>Pengendalian & Kebajikan Haiwan</h3>
+
+        <p>
+          Muhammad Amirul Aiman mempunyai pengalaman mengendalikan pelbagai haiwan seperti burung unta, rusa, kambing, biri-biri, arnab, kuda, ayam, lembu, alpacas, landak, dan burung. Dia memastikan penjagaan yang betul, keselamatan, dan kebajikan harian semua haiwan di taman itu.
+        </p>
+      </div>
+
+      <div class="about-box">
+        <h3>Sokongan Veterinar & Ladang</h3>
+
+        <p>
+          Dia membantu doktor haiwan semasa rawatan asas, menyokong aktiviti pengurusan ladang, dan membantu mengekalkan rekod kesihatan haiwan. Pengalamannya termasuk pengurusan pemakanan dan sokongan perubatan asas di bawah pengawasan.
+        </p>
+      </div>
+
+      <div class="about-box">
+        <h3>Biosekuriti & Penglibatan Pelawat</h3>
+
+        <p>
+          Dia mengamalkan langkah biosekuriti yang ketat untuk mencegah penularan penyakit antara manusia dan haiwan. Beliau juga melibatkan diri dengan pelawat dengan menyediakan maklumat asas tentang haiwan dan mempromosikan pengalaman agropelancongan yang selamat.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 <strong>Taman Agrovet Zoo</strong> | Padang Besar, Perlis
+  </footer>
+
+  <!-- jQuery + Bootstrap JS -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>
+

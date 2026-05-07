@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience - Agrovet Zoo</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+  <style>
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #D0E7D1, #f4fbf4);
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar{
+      background: rgba(0,0,0,0.55);
+      border:none;
+      margin-bottom:0;
+    }
+
+    .navbar .navbar-nav > li > a{
+      color:white !important;
+      font-weight:600;
+      letter-spacing:1px;
+      padding:25px 18px;
+      font-size:15px;
+    }
+
+    .navbar .navbar-nav > li > a:hover{
+      color:#a5d6a7 !important;
+    }
+
+    .navbar .navbar-nav > .active > a{
+      background:transparent !important;
+      color:#a5d6a7 !important;
+      border-bottom:2px solid #a5d6a7;
+    }
+
+    .navbar-toggle{
+      border:2px solid white;
+    }
+
+    .navbar-toggle .icon-bar{
+      background:white;
+    }
+
+    /* ===== MOBILE NAVBAR ===== */
+    @media (max-width:767px){
+
+      .navbar-header{
+        float:none;
+        text-align:center;
+      }
+
+      .navbar-toggle{
+        float:none;
+        display:inline-block;
+        margin:18px auto;
+        padding:12px 20px;
+      }
+
+      .navbar-toggle .icon-bar{
+        width:34px;
+        height:4px;
+      }
+
+      .navbar-collapse{
+        background:rgba(0,0,0,0.85);
+      }
+
+      .navbar .navbar-nav > li > a{
+        padding:14px;
+      }
+    }
+
+    /* ===== HERO ===== */
+    .hero{
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                  url('images/zoo.jpg') center/cover no-repeat;
+      color:white;
+      text-align:center;
+      padding:120px 20px 60px;
+    }
+
+    .hero h1{
+      font-size:48px;
+      letter-spacing:2px;
+      font-weight:600;
+      margin:0;
+    }
+
+    /* ===== EXPERIENCE SECTION ===== */
+    .experience {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .experience h2 {
+      font-size: 44px;
+      color: #2c7a2c;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .experience h2::after{
+      content:'';
+      width:80px;
+      height:4px;
+      background:#2c7a2c;
+      display:block;
+      margin:15px auto 0;
+      border-radius:10px;
+    }
+
+    .experience .content-box{
+      background:white;
+      max-width:1000px;
+      margin:60px auto 0;
+      padding:40px 35px;
+      border-radius:25px;
+      box-shadow:0 15px 25px rgba(0,0,0,0.08);
+      border-top:6px solid #2c7a2c;
+      text-align:left;
+      transition:0.3s ease;
+    }
+
+    .experience .content-box:hover{
+      transform:translateY(-3px);
+      box-shadow:0 20px 30px rgba(0,0,0,0.12);
+    }
+
+    .experience .content-box p{
+      font-size:18px;
+      line-height:1.9;
+      color:#555;
+      margin-bottom:20px;
+    }
+
+    footer{
+      margin-top:80px;
+      background:#2c7a2c;
+      color:white;
+      text-align:center;
+      padding:18px;
+      font-size:15px;
+    }
+
+    /* ===== MOBILE ===== */
+    @media (max-width: 600px) {
+
+      .hero{
+        padding:90px 20px 50px;
+      }
+
+      .hero h1{
+        font-size:28px;
+        line-height:1.4;
+      }
+
+      .experience h2 {
+        font-size: 32px;
+      }
+
+      .experience .content-box{
+        padding:25px 20px;
+      }
+
+      .experience .content-box p{
+        font-size:16px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation">
+    <div class="container">
+
+      <div class="navbar-header">
+
+        <button type="button" class="navbar-toggle"
+                data-toggle="collapse"
+                data-target="#mainNav">
+
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+
+        </button>
+
+      </div>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+
+        <ul class="nav navbar-nav navbar-right">
+
+          <li><a href="index.html">HOME</a></li>
+
+           <li class="active">
+            <a href="abt.html">ABOUT US</a>
+          </li>
+
+          <li><a href="exp.html">EXPERIENCE</a></li>
+
+
+          <li><a href="job.html">JOB ROLE</a></li>
+
+        </ul>
+
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Discover Nature. Learn with Animals. Experience Agro Life.</h1>
+  </div>
+
+  <!-- EXPERIENCE SECTION -->
+  <main>
+
+    <section class="experience">
+
+      <h2>Barisan Hadapan Vaterinar Taman Agrovet Zoo</h2>
+
+      <div class="content-box">
+
+        <p>
+          Muhammad Amirul Aiman adalah seorang pekerja veterinar yang berdedikasi di Taman Agrovet Perlis, bekerja di bawah Jabatan Perkhidmatan Veterinar Negeri Perlis. Beliau adalah pekerja yang  memainkan peranan penting dalam menyokong kesihatan haiwan, kebajikan, dan pendidikan awam dalam persekitaran agropelancongan.
+
+        </p>
+
+        <p>
+          Dia bertanggungjawab untuk memastikan semua haiwan di taman itu sihat, dijaga dengan baik dan selamat untuk pelawat dan kakitangan. Kerjanya menggabungkan penjagaan haiwan praktikal, sokongan asas veterinar, dan interaksi pelawat, menjadikan bahagian penting dalam operasi harian di Taman Agrovet.
+        </p>
+
+      </div>
+
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 <strong>Taman Agrovet Zoo</strong> | Padang Besar, Perlis
+  </footer>
+
+  <!-- jQuery + Bootstrap JS -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>
+```
